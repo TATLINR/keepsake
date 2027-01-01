@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keepsake — Android APK İndir | Çevrimdışı Anı Kitaplığı</title>
+  <meta name="description" content="Fotoğraflarını ve el yazısı notlarını ceviz ahşap raflarda saklayabileceğin, tamamen çevrimdışı çalışan Android fotoğraf albümü ve anı kitaplığı uygulaması Keepsake'i ücretsiz indir.">
+  <meta property="og:title" content="Keepsake — Çevrimdışı Anı Kitaplığı (Android APK)">
+  <meta property="og:description" content="Ceviz ahşap kitaplık, 15 vintage raf dekoru, 3 albüm tarzı, 119+ çıkartma ve tamamen cihaz içi fotoğraf albümü.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo/keepsake_logo.png">
+  <meta name="theme-color" content="#3A2416">
+
+  <link rel="icon" type="image/svg+xml" href="assets/logo/keepsake_logo.svg">
+  <link rel="apple-touch-icon" href="assets/logo/keepsake_logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/samples/aegean_cafe.jpg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Keepsake Ana Sayfa">
+        <span class="brand-mark">
+          <img src="assets/logo/keepsake_logo.svg" alt="Keepsake logosu" width="36" height="36">
+        </span>
+        <span class="brand-name">Keepsake</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Sayfa gezintisi">
+        <a href="#tarzlar">Albüm Tarzları</a>
+        <a href="#ozellikler">Kitaplık &amp; Çıkartmalar</a>
+        <a href="#kurulum">Kurulum</a>
+        <a href="https://github.com/TATLINR/keepsake" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a id="nav-download-btn" class="nav-download" href="https://github.com/TATLINR/keepsake/releases/latest/download/Keepsake.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5"/>
+            <path d="M4 19h16"/>
+          </svg>
+          <span>APK İndir</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Editorial Split Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">Android İçin Çevrimdışı Anı Kitaplığı &bull; <span data-release-version>v1.0.0</span></p>
+          <h1 id="hero-heading" class="hero-title">Anıların ahşap bir kitaplıkta yaşasın.</h1>
+          <p class="hero-lead">
+            Fotoğraflarını ve el yazısı notlarını ceviz ahşap raflarda düzenli albümler halinde sakla.
+            Hesap yok, bulut yüklemesi yok, reklam yok — tüm anıların yalnızca kendi telefonunda kalır.
+          </p>
+
+          <div class="cta-group">
+            <a id="primary-download-btn" class="btn-primary" href="https://github.com/TATLINR/keepsake/releases/latest/download/Keepsake.apk" download="Keepsake.apk">
+              <svg class="btn-primary-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v13m0 0l-5-5m5 5l5-5"/>
+                <path d="M4 20h16"/>
+              </svg>
+              <span class="btn-primary-text">
+                <span class="btn-primary-label">Android APK İndir</span>
+                <span class="btn-primary-meta">Keepsake.apk &middot; <span data-release-version>v1.0.0</span> &middot; <span data-release-size>52.7 MB</span></span>
+              </span>
+            </a>
+
+            <button id="open-qr-modal-btn" type="button" class="btn-secondary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+                <path d="M14 14h3v3h-3zM19 14h2v2h-2zM14 19h2v2h-2zM18 18h3v3h-3z"/>
+              </svg>
+              <span>Telefonundan Tara</span>
+            </button>
+          </div>
+
+          <p class="hero-subnote">
+            Doğrudan <a href="https://github.com/TATLINR/keepsake/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a> üzerinden sunulur.
+            <a href="#indir">SHA-256 doğrulama kodunu gör</a> veya <a href="#kurulum">3 adımlı kurulum rehberine geç</a>.
+          </p>
+
+          <div class="trust-strip" aria-label="Öne çıkan güvenceler">
+            <span class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              %100 Çevrimdışı &amp; Yerel
+            </span>
+            <span class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Ücretsiz &amp; Açık Kaynak
+            </span>
+            <span class="trust-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              Android 6.0 ve üzeri
+            </span>
+          </div>
+        </div>
+
+        <!-- Live Interactive Keepsake Bookshelf Phone Preview -->
+        <div class="phone-stage">
+          <div class="phone-device" aria-label="Keepsake etkileşimli uygulama önizlemesi">
+            <div class="phone-screen">
+              <div class="phone-statusbar" aria-hidden="true">
+                <span>19:42</span>
+                <span class="phone-camera-dot"></span>
+                <span>5G &bull; 94%</span>
+              </div>
+
+              <div class="phone-appbar">
+                <span class="phone-appbar-title">Keepsake</span>
+                <button id="phone-decor-hint" type="button" class="phone-appbar-btn" title="Örnek albümü aç">
+                  <span>Örnek Aç</span>
+                </button>
+              </div>
+
+              <!-- Walnut Bookcase -->
+              <div class="phone-cabinet">
+                <!-- Shelf 1 -->
+                <div class="shelf-row">
+                  <div class="shelf-recess">
+                    <button type="button" class="book-spine book-spine--burgundy" data-open-album="istanbul" aria-label="İstanbul 2026 albümünü aç">
+                      <span class="spine-thumb"><img src="assets/covers/cover_burgundy.jpg" alt=""></span>
+                      <span class="spine-band"></span>
+                      <span class="spine-title">İstanbul 2026</span>
+                      <span class="spine-band"></span>
+                      <img class="spine-sticker" src="assets/stickers/turkiye-16.webp" alt="">
+                    </button>
+
+                    <button type="button" class="book-spine book-spine--sage" data-open-album="ege" aria-label="Ege Notları albümünü aç">
+                      <span class="spine-thumb"><img src="assets/covers/cover_botanical.jpg" alt=""></span>
+                      <span class="spine-band"></span>
+                      <span class="spine-title">Ege Notları</span>
+                      <span class="spine-band"></span>
+                      <img class="spine-sticker" src="assets/stickers/botanical-03.webp" alt="">
+                    </button>
+
+                    <img class="shelf-decor shelf-decor--tall" src="assets/decors/decor_plant.png" alt="Saksı Çiçeği dekoru">
+
+                    <button type="button" class="book-spine book-spine--midnight" data-open-album="gece" aria-label="Gece Yürüyüşü albümünü aç">
+                      <span class="spine-thumb"><img src="assets/covers/cover_night.jpg" alt=""></span>
+                      <span class="spine-band"></span>
+                      <span class="spine-title">Gece Yürüyüşü</span>
+                      <span class="spine-band"></span>
+                      <img class="spine-sticker" src="assets/stickers/midnight-01.webp" alt="">
+                    </button>
+
+                    <img class="shelf-decor shelf-decor--sm" src="assets/decors/decor_cat.png" alt="Kedi Figürü dekoru">
+                  </div>
+                  <div class="shelf-board"></div>
+                </div>
+
+                <!-- Shelf 2 -->
+                <div class="shelf-row">
+                  <div class="shelf-recess">
+                    <img class="shelf-decor shelf-decor--sm" src="assets/decors/decor_clock.png" alt="Masa Saati dekoru">
+                    <img class="shelf-decor shelf-decor--sm" src="assets/decors/decor_mug.png" alt="Kahve Kupası dekoru">
+
+                    <button type="button" class="book-spine book-spine--burgundy" data-open-album="istanbul" aria-label="Boğaz Günlüğü albümünü aç" style="height: 158px;">
+                      <span class="spine-thumb"><img src="assets/samples/istanbul_sunset.jpg" alt=""></span>
+                      <span class="spine-band"></span>
+                      <span class="spine-title">Boğaz Günlüğü</span>
+                      <span class="spine-band"></span>
+                      <img class="spine-sticker" src="assets/stickers/turkiye-05.webp" alt="">
+                    </button>
+
+                    <img class="shelf-decor shelf-decor--sm" src="assets/decors/decor_candle.png" alt="Mum dekoru">
+                    <img class="shelf-decor shelf-decor--sm" src="assets/decors/decor_globe.png" alt="Mini Küre dekoru">
+                  </div>
+                  <div class="shelf-board"></div>
+                </div>
+
+                <button id="phone-fab-btn" type="button" class="phone-fab" aria-label="Örnek albüm sayfasını aç">
+                  <span>+ Yeni albüm</span>
+                </button>
+              </div>
+
+              <!-- Open Album Page Overlay inside Phone -->
+              <div id="phone-viewer" class="phone-viewer" data-theme="polaroid" aria-hidden="true">
+                <div class="viewer-topbar">
+                  <button id="viewer-back-btn" type="button" class="viewer-back-btn">&larr; Kitaplık</button>
+                  <span id="viewer-album-title" class="viewer-album-name">İstanbul 2026</span>
+                </div>
+
+                <div id="viewer-page-card" class="viewer-page-card">
+                  <div>
+                    <div class="viewer-photo-wrap">
+                      <span class="viewer-washi" aria-hidden="true"></span>
+                      <img id="viewer-photo" class="viewer-photo" src="assets/samples/istanbul_sunset.jpg" alt="Albüm fotoğraf önizlemesi">
+                    </div>
+                    <div class="viewer-note-area">
+                      <div id="viewer-date" class="viewer-date">14 EKİM 2026</div>
+                      <p id="viewer-note" class="viewer-note">Vapurun arka güvertesinden Galata'ya gün batımı. Martı sesleri ve ılık sonbahar rüzgarı...</p>
+                    </div>
+                  </div>
+                  <img id="viewer-sticker" class="viewer-sticker-float" src="assets/stickers/turkiye-16.webp" alt="">
+                  <div class="viewer-footer">
+                    <span id="viewer-page-num">Sayfa 1 / 2</span>
+                    <button id="viewer-turn-btn" type="button" class="viewer-turn-btn">Sayfayı Çevir &rarr;</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <p class="phone-caption">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/>
+              <path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2"/>
+              <path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8"/>
+              <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>
+            </svg>
+            Raflardaki kitaplara dokunarak albüm sayfalarını incele
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Interactive 3 Album Styles -->
+    <section id="tarzlar" class="section section--linen" aria-labelledby="styles-heading">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="section-kicker">Üç Özgün Albüm Tarzı</p>
+          <h2 id="styles-heading" class="section-title">Her anı kendi atmosferinde saklanır.</h2>
+          <p class="section-desc">
+            Yeni bir albüm oluştururken üç özenli kağıt ve kapak tarzından birini seçebilir,
+            istersen kendi fotoğrafını özel cilt kapağı olarak belirleyebilirsin.
+          </p>
+        </div>
+
+        <div style="text-align: center;" class="reveal">
+          <div class="style-tabs" role="tablist" aria-label="Albüm tarzı seçimi">
+            <button id="tab-polaroid" type="button" class="style-tab is-active" role="tab" aria-selected="true" data-style="polaroid">Polaroid</button>
+            <button id="tab-scrapbook" type="button" class="style-tab" role="tab" aria-selected="false" data-style="scrapbook">Anı Defteri</button>
+            <button id="tab-minimal" type="button" class="style-tab" role="tab" aria-selected="false" data-style="minimal">Minimalist</button>
+          </div>
+        </div>
+
+        <div class="style-stage reveal">
+          <div class="hardcover-wrap">
+            <div class="hardcover-book" id="style-book">
+              <span class="hardcover-ribbon" id="style-ribbon" aria-hidden="true"></span>
+              <img id="style-cover-img" class="hardcover-img" src="assets/covers/cover_burgundy.jpg" alt="Polaroid albüm kapağı">
+              <div class="hardcover-plate">
+                <div id="style-book-title" class="hardcover-plate-title">İstanbul 2026</div>
+                <div id="style-book-sub" class="hardcover-plate-sub">Polaroid Tarzı &middot; 12 Sayfa</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div id="style-kicker" class="style-info-kicker">Klasik Sıcaklık</div>
+            <h3 id="style-title" class="style-info-title">Polaroid</h3>
+            <p id="style-desc" class="style-info-desc">
+              Bordo çiçek desenli cilt kapağı, kırık beyaz polaroid fotoğraf baskıları, hafif eğimli çerçeveler
+              ve Playfair başlıklarla zamansız bir fotoğraf albümü hissi.
+            </p>
+
+            <div id="style-page-preview" class="style-page-preview" data-theme="polaroid">
+              <div class="style-photo-frame">
+                <span class="style-washi-strip" aria-hidden="true"></span>
+                <img id="style-sample-photo" src="assets/samples/istanbul_sunset.jpg" alt="Örnek albüm sayfası fotoğrafı">
+              </div>
+              <div>
+                <p id="style-sample-note" class="style-note-quote">
+                  &ldquo;Boğazın serin rüzgarı ve gökyüzünde altın bir çizgi...&rdquo;
+                </p>
+                <div id="style-swatches" class="style-swatches" aria-label="Tema renk paleti">
+                  <span class="swatch-dot" style="background:#6B3F2E;"></span>
+                  <span class="swatch-dot" style="background:#FFFCF6;"></span>
+                  <span class="swatch-dot" style="background:#A9553E;"></span>
+                  <span class="swatch-label">Bordo Cilt &bull; Krem Kağıt &bull; Caveat El Yazısı</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Crafted Features — Decors, Stickers, Page Craft & Offline Privacy -->
+    <section id="ozellikler" class="section" aria-labelledby="features-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Detaylardaki Özen</p>
+          <h2 id="features-heading" class="section-title">Dijital bir klasör değil, sana ait sıcak bir kütüphane.</h2>
+          <p class="section-desc">
+            Albümlerinin kalınlığı sayfa sayısına göre artar; sürükle-bırak ya da tek dokunuşla
+            raflarda yerini değiştirir, yanlarına vintage raf objeleri dizersin.
+          </p>
+        </div>
+
+        <div class="feature-rows">
+          <!-- Shelf & Decors Showcase -->
+          <article class="feature-band reveal">
+            <div class="feature-band-head">
+              <div>
+                <h3>Ceviz Raflar ve 15 Özel Raf Dekoru</h3>
+                <p>
+                  Suluboya saksı çiçeği, kavanoz mum, pirinç masa saati, kahve kupası, mini küre ve kedi figürünün yanı sıra
+                  Galata Kulesi, çay bardağı ve kar küresi gibi objelerle kitaplığını kişiselleştir.
+                </p>
+              </div>
+            </div>
+
+            <div class="decor-shelf-cabinet" aria-label="Keepsake raf dekorları önizlemesi">
+              <div class="decor-shelf-stage">
+                <figure class="decor-figure" title="Saksı Çiçeği"><img src="assets/decors/decor_plant.png" alt="Saksı Çiçeği"></figure>
+                <figure class="decor-figure" title="Mum"><img src="assets/decors/decor_candle.png" alt="Kavanoz Mum"></figure>
+                <figure class="decor-figure" title="Masa Saati"><img src="assets/decors/decor_clock.png" alt="Pirinç Masa Saati"></figure>
+                <figure class="decor-figure" title="Kahve Kupası"><img src="assets/decors/decor_mug.png" alt="Porselen Kahve Kupası"></figure>
+                <figure class="decor-figure" title="Mini Küre"><img src="assets/decors/decor_globe.png" alt="Mini Küre"></figure>
+                <figure class="decor-figure" title="Kedi Figürü"><img src="assets/decors/decor_cat.png" alt="Seramik Kedi Figürü"></figure>
+                <figure class="decor-figure" title="Galata Kulesi"><img src="assets/stickers/turkiye-16.webp" alt="Galata Kulesi"></figure>
+                <figure class="decor-figure" title="Nostaljik Tramvay"><img src="assets/stickers/turkiye-26.webp" alt="Nostaljik Tramvay"></figure>
+              </div>
+              <div class="decor-plank"></div>
+            </div>
+
+            <div class="decor-labels" aria-hidden="true">
+              <span>Saksı Çiçeği</span>
+              <span>Kavanoz Mum</span>
+              <span>Masa Saati</span>
+              <span>Kahve Kupası</span>
+              <span>Mini Küre</span>
+              <span>Kedi Figürü</span>
+              <span>Galata Kulesi</span>
+              <span>Nostaljik Tramvay</span>
+              <span>+7 mevsimlik obje</span>
+            </div>
+          </article>
+
+          <!-- 119+ Stickers Interactive Board -->
+          <article class="feature-band reveal">
+            <div class="feature-band-head">
+              <div>
+                <h3>119+ Koleksiyon Çıkartması</h3>
+                <p>
+                  Sayfaların dilediğin noktasına serbestçe çıkartma yerleştir, boyutlandır ve döndür.
+                  Botanik çizimlerden Türkiye simgelerine kadar 6 tematik koleksiyon dahili olarak gelir.
+                </p>
+              </div>
+
+              <div class="sticker-filters" role="group" aria-label="Çıkartma kategorisi filtrele">
+                <button type="button" class="sticker-filter-btn is-active" data-sticker-filter="all">Tümü</button>
+                <button type="button" class="sticker-filter-btn" data-sticker-filter="turkiye">Türkiye</button>
+                <button type="button" class="sticker-filter-btn" data-sticker-filter="cicek">Çiçek</button>
+                <button type="button" class="sticker-filter-btn" data-sticker-filter="sonbahar">Sonbahar</button>
+                <button type="button" class="sticker-filter-btn" data-sticker-filter="kedi">Kedi</button>
+                <button type="button" class="sticker-filter-btn" data-sticker-filter="muhur">Kış &amp; Mühür</button>
+              </div>
+            </div>
+
+            <div id="sticker-board" class="sticker-board">
+              <div class="sticker-cell" data-cat="turkiye"><img src="assets/stickers/turkiye-16.webp" alt="Galata Kulesi çıkartması"></div>
+              <div class="sticker-cell" data-cat="turkiye"><img src="assets/stickers/turkiye-26.webp" alt="Nostaljik Tramvay çıkartması"></div>
+              <div class="sticker-cell" data-cat="turkiye"><img src="assets/stickers/turkiye-05.webp" alt="Çay Bardağı çıkartması"></div>
+              <div class="sticker-cell" data-cat="cicek"><img src="assets/stickers/botanical-03.webp" alt="Botanik çiçek çıkartması"></div>
+              <div class="sticker-cell" data-cat="cicek"><img src="assets/stickers/botanical-10.webp" alt="Botanik yaprak çıkartması"></div>
+              <div class="sticker-cell" data-cat="cicek"><img src="assets/stickers/botanical-18.webp" alt="Kır çiçeği çıkartması"></div>
+              <div class="sticker-cell" data-cat="sonbahar"><img src="assets/stickers/autumn-08.webp" alt="Balkabağı çıkartması"></div>
+              <div class="sticker-cell" data-cat="sonbahar"><img src="assets/stickers/autumn-13.webp" alt="Bal Kavanozu çıkartması"></div>
+              <div class="sticker-cell" data-cat="sonbahar"><img src="assets/stickers/autumn-15.webp" alt="Ayıcık çıkartması"></div>
+              <div class="sticker-cell" data-cat="kedi"><img src="assets/stickers/cats-01.webp" alt="Kedi çıkartması"></div>
+              <div class="sticker-cell" data-cat="kedi"><img src="assets/stickers/cats-05.webp" alt="Sevimli kedi çıkartması"></div>
+              <div class="sticker-cell" data-cat="kedi"><img src="assets/stickers/autumn-05.webp" alt="Uyuyan kedi çıkartması"></div>
+              <div class="sticker-cell" data-cat="muhur"><img src="assets/stickers/lavender-02.webp" alt="Lavanta mühür çıkartması"></div>
+              <div class="sticker-cell" data-cat="muhur"><img src="assets/stickers/midnight-01.webp" alt="Gece gökyüzü çıkartması"></div>
+              <div class="sticker-cell" data-cat="muhur"><img src="assets/stickers/lace-01.webp" alt="Dantel detay çıkartması"></div>
+              <div class="sticker-cell" data-cat="muhur"><img src="assets/stickers/cozy-52.webp" alt="Kar küresi çıkartması"></div>
+              <div class="sticker-cell" data-cat="muhur"><img src="assets/stickers/winter-02.webp" alt="Yılbaşı ağacı çıkartması"></div>
+            </div>
+          </article>
+
+          <!-- Two-column Highlights -->
+          <div class="two-col-highlights">
+            <article class="editorial-card reveal">
+              <div class="editorial-card-num">01 / SAYFA DENEYİMİ</div>
+              <h3>Kağıt kıvrılmasıyla gerçek defter hissi</h3>
+              <p>
+                Kitap sırtına dokunduğunda albüm 3D animasyonla raftan öne gelir; sayfaları dokunarak veya kaydırarak
+                yumuşak kağıt kıvrılması (paper curl) efektiyle çevirirsin.
+              </p>
+              <ul class="editorial-list">
+                <li>Tekli, İkili ve 4&rsquo;lü Kolaj sayfa düzenleri</li>
+                <li>Fotoğraflar kırpılmadan çerçeveye tam sığar, dokununca tam ekran açılır</li>
+                <li>Her sayfada tarih etiketi ve el yazısı not alanı</li>
+              </ul>
+            </article>
+
+            <article class="editorial-card reveal">
+              <div class="editorial-card-num">02 / GİZLİLİK ÖNCE GELİR</div>
+              <h3>Sadece senin telefonunda, tamamen çevrimdışı</h3>
+              <p>
+                Keepsake hiçbir sunucuya fotoğraf göndermez, üyelik istemez ve internet bağlantısına ihtiyaç duymaz.
+                En özel anıların yalnızca cihazının yerel depolamasında güvende kalır.
+              </p>
+              <ul class="editorial-list">
+                <li>Kayıt, giriş veya abonelik gerektirmez</li>
+                <li>Reklam, izleyici veya analiz SDK&rsquo;sı içermez</li>
+                <li>Tüm kaynak kodu GitHub üzerinde açıkça incelenebilir</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: 3-Step Android Installation Guide -->
+    <section id="kurulum" class="section section--linen" aria-labelledby="install-heading">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">Kurulum Rehberi</p>
+          <h2 id="install-heading" class="section-title">Android telefonuna 1 dakikada kur.</h2>
+          <p class="section-desc">
+            Keepsake, mağaza aracısı olmadan doğrudan GitHub Releases üzerinden APK olarak dağıtılır.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card reveal">
+            <div class="step-num">01</div>
+            <h3>APK Dosyasını İndir</h3>
+            <p>
+              Yukarıdaki veya aşağıdaki indirme düğmesine dokunarak <strong>Keepsake.apk</strong> dosyasını
+              Android cihazına kaydet. Bilgisayardaysan QR kodu telefon kameranla okutabilirsin.
+            </p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-num">02</div>
+            <h3>Yükleme İznini Onayla</h3>
+            <p>
+              İndirilen dosyayı aç. Android ilk kez mağaza dışı kurulum için onay isterse,
+              <strong>Ayarlar &rarr; Bu kaynaktan izin ver</strong> seçeneğini aktif edip <strong>Yükle</strong>&rsquo;ye dokun.
+            </p>
+          </div>
+
+          <div class="step-card reveal">
+            <div class="step-num">03</div>
+            <h3>İlk Albümünü Rafa Koy</h3>
+            <p>
+              Keepsake&rsquo;i aç, <strong>+ Yeni albüm</strong> düğmesiyle ilk anı defterini oluştur,
+              tarzını seç ve ceviz kitaplığını dilediğin dekorlarla süslemeye başla.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Walnut Release & Verification Download Band -->
+    <section id="indir" class="section" aria-labelledby="download-panel-heading">
+      <div class="container">
+        <div class="download-panel reveal">
+          <div>
+            <p class="download-panel-kicker">Resmi Sürüm &amp; Doğrulama</p>
+            <h2 id="download-panel-heading">Keepsake&rsquo;i şimdi indir</h2>
+            <p class="download-panel-desc" id="release-notes-text">
+              Ceviz ahşap kitaplık, vintage raf dekorları, kişiselleştirilebilir kapaklar, 119+ çıkartma,
+              kağıt kıvrılması sayfa çevirme efekti ve tamamen çevrimdışı fotoğraf albümü.
+            </p>
+
+            <div class="release-specs">
+              <div>
+                <span class="spec-label">Sürüm</span>
+                <span class="spec-value" data-release-version>v1.0.0</span>
+              </div>
+              <div>
+                <span class="spec-label">Dosya Boyutu</span>
+                <span class="spec-value" data-release-size>52.7 MB</span>
+              </div>
+              <div>
+                <span class="spec-label">Yayın Tarihi</span>
+                <span class="spec-value" data-release-date>25 Aralık 2026</span>
+              </div>
+              <div>
+                <span class="spec-label">Platform</span>
+                <span class="spec-value">Android APK</span>
+              </div>
+            </div>
+
+            <div class="download-panel-actions">
+              <a id="footer-download-btn" class="btn-brass" href="https://github.com/TATLINR/keepsake/releases/latest/download/Keepsake.apk" download="Keepsake.apk">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 3v13m0 0l-5-5m5 5l5-5"/>
+                  <path d="M4 20h16"/>
+                </svg>
+                <span>Keepsake.apk İndir (<span data-release-version>v1.0.0</span>)</span>
+              </a>
+
+              <a id="github-release-link" class="btn-ghost-light" href="https://github.com/TATLINR/keepsake/releases/latest" target="_blank" rel="noopener noreferrer">
+                GitHub Releases
+              </a>
+            </div>
+
+            <div class="checksum-bar" aria-label="SHA-256 bütünlük doğrulama kodu">
+              <span class="checksum-tag">SHA-256</span>
+              <code id="sha256-value" class="checksum-code">bc162bbf8e48e5e1d53aa519eb9485851cded5c11307fcc3a05d99a600ba23b7</code>
+              <button id="copy-sha-btn" type="button" class="checksum-copy">Kopyala</button>
+            </div>
+          </div>
+
+          <div class="qr-card">
+            <img src="assets/qr-download.svg" alt="Keepsake APK indirme QR kodu" width="178" height="178">
+            <p class="qr-card-title">Telefonla Tara &amp; İndir</p>
+            <p class="qr-card-sub">Son sürüm Keepsake.apk</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="brand-mark" style="width:28px;height:28px;border-radius:7px;">
+          <img src="assets/logo/keepsake_logo.svg" alt="" width="28" height="28">
+        </span>
+        <span class="brand-name" style="font-size:18px;">Keepsake</span>
+        <span style="font-size:13px;color:var(--ink-muted);">&mdash; Flutter ile özenle geliştirildi.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com/TATLINR/keepsake" target="_blank" rel="noopener noreferrer">Kaynak Kodu</a>
+        <a href="https://github.com/TATLINR/keepsake/releases" target="_blank" rel="noopener noreferrer">Tüm Sürümler</a>
+        <a href="https://github.com/TATLINR/keepsake/issues" target="_blank" rel="noopener noreferrer">Geri Bildirim</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- QR Modal -->
+  <div id="qr-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="qr-modal-title" aria-hidden="true">
+    <div class="modal-card">
+      <button id="close-qr-modal-btn" type="button" class="modal-close" aria-label="Pencereyi kapat">&times;</button>
+      <h3 id="qr-modal-title">Telefonundan Hemen İndir</h3>
+      <p>Android telefonunun kamerasını bu QR koda tutarak <strong>Keepsake.apk</strong> indirme bağlantısını doğrudan açabilirsin.</p>
+      <img class="modal-qr" src="assets/qr-download.svg" alt="Keepsake.apk QR Kodu" width="210" height="210">
+      <div class="modal-url">github.com/TATLINR/keepsake<br>releases/latest &rarr; Keepsake.apk</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
