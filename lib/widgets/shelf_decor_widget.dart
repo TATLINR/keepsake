@@ -22,8 +22,6 @@ class ShelfDecorWidget extends StatelessWidget {
         ShelfDecorType.globe => 0.54,
         ShelfDecorType.pottedPlant => 0.56,
         ShelfDecorType.vintageClock => 0.62,
-        ShelfDecorType.honeyJar => 0.62,
-        ShelfDecorType.snowGlobe => 0.64,
         ShelfDecorType.catFigurine => 0.64,
         ShelfDecorType.candle => 0.66,
         ShelfDecorType.pumpkin => 0.68,
@@ -31,11 +29,10 @@ class ShelfDecorWidget extends StatelessWidget {
         ShelfDecorType.teddyBear => 0.72,
         ShelfDecorType.coffeeMug => 0.78,
         ShelfDecorType.teaGlass => 0.78,
-        ShelfDecorType.sleepyCat => 0.78,
         ShelfDecorType.tram => 0.86,
       };
 
-  /// Yuvarlak tabanlı objelerin (tabak, ayak vb.) gölgeye tam oturması için ince kaydırma.
+  /// Yuvarlak tabanlı objelerin (tabak, ray vb.) gölgeye tam oturması için ince kaydırma.
   double get _groundOffset => switch (type) {
         ShelfDecorType.coffeeMug ||
         ShelfDecorType.teaGlass ||
@@ -56,44 +53,29 @@ class ShelfDecorWidget extends StatelessWidget {
         alignment: Alignment.bottomCenter,
         children: [
           if (showShelfShadow) ...[
-            // Raf yüzeyine yumuşak yayılan ortam gölgesi
+            // Raf yüzeyine taban boyunca yumuşak yayılan geniş oval gölge
             Positioned(
-              bottom: -5,
+              bottom: -3,
               child: IgnorePointer(
                 child: Container(
-                  width: (baseW * 1.24).clamp(24.0, width * 1.05),
-                  height: 12,
-                  decoration: const BoxDecoration(
-                    borderRadius: BorderRadius.all(Radius.elliptical(60, 14)),
-                    gradient: RadialGradient(
-                      colors: [
-                        Color(0x88100602),
-                        Color(0x42100602),
-                        Color(0x00100602),
-                      ],
-                      stops: [0.0, 0.56, 1.0],
-                    ),
-                  ),
-                ),
-              ),
-            ),
-            // Objenin ahşaba değdiği noktadaki keskin temas gölgesi (ambient occlusion)
-            Positioned(
-              bottom: -2,
-              child: IgnorePointer(
-                child: Container(
-                  width: (baseW * 0.94).clamp(18.0, width * 0.92),
-                  height: 5.5,
-                  decoration: const BoxDecoration(
-                    borderRadius: BorderRadius.all(Radius.elliptical(50, 8)),
-                    gradient: RadialGradient(
-                      colors: [
-                        Color(0xCC090301),
-                        Color(0x73090301),
-                        Color(0x00090301),
-                      ],
-                      stops: [0.0, 0.62, 1.0],
-                    ),
+                  width: (baseW * 0.96).clamp(18.0, width * 0.9),
+                  height: 6,
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(20),
+                    boxShadow: const [
+                      BoxShadow(
+                        color: Color(0x700A0401),
+                        blurRadius: 9,
+                        spreadRadius: 1,
+                        offset: Offset(0, 1),
+                      ),
+                      BoxShadow(
+                        color: Color(0xA6080301),
+                        blurRadius: 3.5,
+                        spreadRadius: -0.5,
+                        offset: Offset(0, 0.5),
+                      ),
+                    ],
                   ),
                 ),
               ),

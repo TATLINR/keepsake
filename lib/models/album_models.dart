@@ -230,9 +230,6 @@ enum ShelfDecorType {
   galataTower('Galata Kulesi', 'assets/decors/decor_galata.png'),
   tram('Nostaljik Tramvay', 'assets/decors/decor_tram.png'),
   pumpkin('Balkabağı', 'assets/decors/decor_pumpkin.png'),
-  sleepyCat('Uyuyan Kedi', 'assets/stickers/autumn-05.webp'),
-  honeyJar('Bal Kavanozu', 'assets/stickers/autumn-13.webp'),
-  snowGlobe('Kar Küresi', 'assets/stickers/cozy-52.webp'),
   christmasTree('Yılbaşı Ağacı', 'assets/stickers/winter-02.webp');
 
   const ShelfDecorType(this.label, this.asset);
@@ -240,11 +237,15 @@ enum ShelfDecorType {
   final String label;
   final String asset;
 
+  static ShelfDecorType? tryFromName(String? value) {
+    for (final type in ShelfDecorType.values) {
+      if (type.name == value) return type;
+    }
+    return null;
+  }
+
   static ShelfDecorType fromName(String? value) {
-    return ShelfDecorType.values.firstWhere(
-      (type) => type.name == value,
-      orElse: () => ShelfDecorType.pottedPlant,
-    );
+    return tryFromName(value) ?? ShelfDecorType.pottedPlant;
   }
 }
 
@@ -285,9 +286,13 @@ class ShelfDecorItem {
   }
 
   factory ShelfDecorItem.fromJson(Map<String, dynamic> json) {
+    final type = ShelfDecorType.tryFromName(json['type'] as String?);
+    if (type == null) {
+      throw const FormatException('Kaldırılmış dekor türü');
+    }
     return ShelfDecorItem(
       id: json['id'] as String? ?? '',
-      type: ShelfDecorType.fromName(json['type'] as String?),
+      type: type,
       shelfIndex: (json['shelfIndex'] as num?)?.toInt() ?? 0,
       slotIndex: (json['slotIndex'] as num?)?.toInt() ?? 0,
     );
