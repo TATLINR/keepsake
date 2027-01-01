@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_NAME = 'keepsake-pwa-v3';
+const CACHE_NAME = 'keepsake-pwa-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -43,8 +43,13 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Navigation requests: network first, fall back to cached index.html offline
-  if (request.mode === 'navigate') {
+  // Network-first for HTML, JS, manifest, and decors so updates arrive immediately while keeping full offline fallback
+  const isFreshFirst =
+    request.mode === 'navigate' ||
+    /\.(html|js|json)$/i.test(url.pathname) ||
+    url.pathname.includes('/decors/');
+
+  if (isFreshFirst) {
     event.respondWith(
       fetch(request)
         .then((response) => {
@@ -54,12 +59,14 @@ self.addEventListener('fetch', (event) => {
           }
           return response;
         })
-        .catch(() => caches.match('./index.html'))
+        .catch(() =>
+          caches.match(request).then((cached) => cached || caches.match('./index.html'))
+        )
     );
     return;
   }
 
-  // Static app assets, fonts, decors, stickers, canvaskit: cache first + runtime cache
+  // Heavy static assets (canvaskit, fonts, stickers): cache first + runtime cache
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;

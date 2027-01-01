@@ -368,8 +368,8 @@ class _Shelf extends StatelessWidget {
   const _Shelf({required this.slots});
 
   static const height = 240.0;
-  static const _board = 18.0;
-  static const _deck = 14.0;
+  static const _board = 16.0;
+  static const _deck = 24.0;
 
   final List<Widget> slots;
 
@@ -384,19 +384,19 @@ class _Shelf extends StatelessWidget {
           top: 0,
           bottom: _board + _deck,
           child: WoodPanel(
-            color: Color(0xFF6A452C),
+            color: Color(0xFF633E26),
             child: DecoratedBox(
               // Üst raftan düşen gölge ve arka köşeye doğru koyulaşan iç yüzey.
               decoration: BoxDecoration(
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  stops: [0, 0.16, 0.65, 1],
+                  stops: [0, 0.18, 0.72, 1],
                   colors: [
-                    Color(0xA6000000),
-                    Color(0x33000000),
-                    Color(0x0A000000),
-                    Color(0x52000000),
+                    Color(0xB3000000),
+                    Color(0x36000000),
+                    Color(0x12000000),
+                    Color(0x73000000),
                   ],
                 ),
               ),
@@ -404,25 +404,28 @@ class _Shelf extends StatelessWidget {
             ),
           ),
         ),
-        // 2. Kitapların ve dekorların üzerine oturduğu yatay ahşap raf tablası
+        // 2. Kitapların ve dekorların üzerine oturduğu yatay 3D ahşap raf yüzeyi
         const Positioned(
           left: 0,
           right: 0,
           bottom: _board,
           height: _deck,
           child: WoodPanel(
-            color: Color(0xFF845535),
+            color: Color(0xFF8C5B39),
             child: DecoratedBox(
               decoration: BoxDecoration(
+                border: Border(
+                  top: BorderSide(color: Color(0x99160903), width: 1.5),
+                ),
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  stops: [0, 0.28, 0.82, 1],
+                  stops: [0, 0.35, 0.85, 1],
                   colors: [
-                    Color(0x6E1A0B04),
-                    Color(0x221A0B04),
-                    Color(0x16FFE2B8),
-                    Color(0x38FFE2B8),
+                    Color(0x781A0B04),
+                    Color(0x241A0B04),
+                    Color(0x18FFE5BE),
+                    Color(0x40FFE5BE),
                   ],
                 ),
               ),
@@ -437,18 +440,18 @@ class _Shelf extends StatelessWidget {
           bottom: 0,
           height: _board,
           child: WoodPanel(
-            color: Color(0xFF9A643D),
+            color: Color(0xFF9F6840),
             child: DecoratedBox(
               decoration: BoxDecoration(
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  stops: [0, 0.14, 0.24, 1],
+                  stops: [0, 0.16, 0.28, 1],
                   colors: [
-                    Color(0x66FFE2B8),
-                    Color(0x33FFE2B8),
+                    Color(0x78FFE6C2),
+                    Color(0x38FFE6C2),
                     Color(0x00000000),
-                    Color(0x7A000000),
+                    Color(0x88000000),
                   ],
                 ),
               ),
@@ -456,12 +459,12 @@ class _Shelf extends StatelessWidget {
             ),
           ),
         ),
-        // 4. Kitaplar ve 3D dekorlar raf tablasının üzerinde konumlanır
+        // 4. Kitaplar ve 3D dekorlar raf tablasının tam üzerine oturur
         Positioned.fill(
           left: 8,
-          top: 14,
+          top: 12,
           right: 8,
-          bottom: _board + 5,
+          bottom: _board + 7,
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [for (final slot in slots) Expanded(child: slot)],
