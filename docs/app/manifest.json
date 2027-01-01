@@ -1,0 +1,36 @@
+{
+    "name": "Keepsake — Anı Kitaplığı",
+    "short_name": "Keepsake",
+    "start_url": "./",
+    "scope": "./",
+    "display": "standalone",
+    "background_color": "#24160D",
+    "theme_color": "#3A2416",
+    "description": "Ceviz ahşap kitaplıkta fotoğraflarını ve el yazısı notlarını saklayabileceğin çevrimdışı anı albümü.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

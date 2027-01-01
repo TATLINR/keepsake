@@ -1,12 +1,13 @@
 {
-    "name": "Keepsake",
+    "name": "Keepsake — Anı Kitaplığı",
     "short_name": "Keepsake",
-    "start_url": ".",
+    "start_url": "./",
+    "scope": "./",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
-    "orientation": "portrait-primary",
+    "background_color": "#24160D",
+    "theme_color": "#3A2416",
+    "description": "Ceviz ahşap kitaplıkta fotoğraflarını ve el yazısı notlarını saklayabileceğin çevrimdışı anı albümü.",
+    "orientation": "any",
     "prefer_related_applications": false,
     "icons": [
         {

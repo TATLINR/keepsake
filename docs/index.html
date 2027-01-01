@@ -35,6 +35,7 @@
         <a href="#tarzlar">Albüm Tarzları</a>
         <a href="#ozellikler">Kitaplık &amp; Çıkartmalar</a>
         <a href="#kurulum">Kurulum</a>
+        <a href="./app/">Bilgisayarda Aç</a>
         <a href="https://github.com/TATLINR/keepsake" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
 
@@ -55,11 +56,11 @@
     <section class="hero" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="hero-kicker">Android İçin Çevrimdışı Anı Kitaplığı &bull; <span data-release-version>v1.0.0</span></p>
+          <p class="hero-kicker">Android &amp; Bilgisayar İçin Çevrimdışı Anı Kitaplığı &bull; <span data-release-version>v1.0.0</span></p>
           <h1 id="hero-heading" class="hero-title">Anıların ahşap bir kitaplıkta yaşasın.</h1>
           <p class="hero-lead">
             Fotoğraflarını ve el yazısı notlarını ceviz ahşap raflarda düzenli albümler halinde sakla.
-            Hesap yok, bulut yüklemesi yok, reklam yok — tüm anıların yalnızca kendi telefonunda kalır.
+            Hesap yok, bulut yüklemesi yok, reklam yok — tüm anıların yalnızca kendi cihazında kalır.
           </p>
 
           <div class="cta-group">
@@ -74,20 +75,28 @@
               </span>
             </a>
 
-            <button id="open-qr-modal-btn" type="button" class="btn-secondary">
+            <a id="pc-pwa-btn" class="btn-secondary btn-secondary--desktop" href="./app/">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                <line x1="8" y1="21" x2="16" y2="21"/>
+                <line x1="12" y1="17" x2="12" y2="21"/>
+              </svg>
+              <span>Bilgisayarda Aç / Kur</span>
+            </a>
+
+            <button id="open-qr-modal-btn" type="button" class="btn-secondary btn-secondary--icon" title="Android APK QR kodunu göster" aria-label="Android APK QR kodunu göster">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="3" y="3" width="7" height="7" rx="1"/>
                 <rect x="14" y="3" width="7" height="7" rx="1"/>
                 <rect x="3" y="14" width="7" height="7" rx="1"/>
                 <path d="M14 14h3v3h-3zM19 14h2v2h-2zM14 19h2v2h-2zM18 18h3v3h-3z"/>
               </svg>
-              <span>Telefonundan Tara</span>
             </button>
           </div>
 
           <p class="hero-subnote">
-            Doğrudan <a href="https://github.com/TATLINR/keepsake/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a> üzerinden sunulur.
-            <a href="#indir">SHA-256 doğrulama kodunu gör</a> veya <a href="#kurulum">3 adımlı kurulum rehberine geç</a>.
+            Android için <a href="https://github.com/TATLINR/keepsake/releases" target="_blank" rel="noopener noreferrer">GitHub Releases</a> veya bilgisayar için Chrome/Edge üzerinden tek tıkla <strong>PWA masaüstü uygulaması</strong> olarak kur.
+            <a href="#indir">SHA-256 doğrulama kodu</a> &middot; <a href="#kurulum">Kurulum rehberi</a>.
           </p>
 
           <div class="trust-strip" aria-label="Öne çıkan güvenceler">
@@ -454,6 +463,24 @@
             </p>
           </div>
         </div>
+
+        <div class="desktop-install-banner reveal">
+          <div>
+            <h3>Bilgisayarına Kurmak İçin (Windows, macOS, Linux)</h3>
+            <p>
+              <strong>Bilgisayarda Aç / Kur</strong> düğmesiyle Keepsake&rsquo;i Chrome veya Edge tarayıcısında aç;
+              adres çubuğunun sağındaki <strong>Yükle (Install)</strong> simgesine tıklayarak masaüstüne bağımsız uygulama penceresi olarak kur.
+            </p>
+          </div>
+          <a class="btn-secondary" href="./app/">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <line x1="8" y1="21" x2="16" y2="21"/>
+              <line x1="12" y1="17" x2="12" y2="21"/>
+            </svg>
+            <span>Bilgisayarda Aç</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -465,7 +492,7 @@
             <p class="download-panel-kicker">Resmi Sürüm &amp; Doğrulama</p>
             <h2 id="download-panel-heading">Keepsake&rsquo;i şimdi indir</h2>
             <p class="download-panel-desc" id="release-notes-text">
-              Ceviz ahşap kitaplık, vintage raf dekorları, kişiselleştirilebilir kapaklar, 119+ çıkartma,
+              Ceviz ahşap kitaplık, 3D raf dekorları, kişiselleştirilebilir kapaklar, 119+ çıkartma,
               kağıt kıvrılması sayfa çevirme efekti ve tamamen çevrimdışı fotoğraf albümü.
             </p>
 
@@ -484,7 +511,7 @@
               </div>
               <div>
                 <span class="spec-label">Platform</span>
-                <span class="spec-value">Android APK</span>
+                <span class="spec-value">Android APK &amp; Web/PWA</span>
               </div>
             </div>
 
@@ -495,6 +522,10 @@
                   <path d="M4 20h16"/>
                 </svg>
                 <span>Keepsake.apk İndir (<span data-release-version>v1.0.0</span>)</span>
+              </a>
+
+              <a id="footer-pwa-link" class="btn-ghost-light" href="./app/">
+                Bilgisayarda Aç (PWA)
               </a>
 
               <a id="github-release-link" class="btn-ghost-light" href="https://github.com/TATLINR/keepsake/releases/latest" target="_blank" rel="noopener noreferrer">

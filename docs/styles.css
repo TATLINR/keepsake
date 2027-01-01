@@ -357,6 +357,37 @@ button {
   color: var(--walnut-header);
 }
 
+.btn-secondary--icon {
+  padding: 15px 16px;
+}
+
+.desktop-install-banner {
+  margin-top: 24px;
+  background: var(--surface-cream);
+  border: 1px solid var(--hairline-strong);
+  border-radius: var(--radius-md);
+  padding: 24px 28px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.desktop-install-banner h3 {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+
+.desktop-install-banner p {
+  font-size: 14.5px;
+  color: var(--ink-secondary);
+  margin: 0;
+  max-width: 660px;
+}
+
 .hero-subnote {
   font-size: 13px;
   color: var(--ink-muted);
