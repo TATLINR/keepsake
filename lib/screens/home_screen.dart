@@ -368,43 +368,73 @@ class _Shelf extends StatelessWidget {
   const _Shelf({required this.slots});
 
   static const height = 240.0;
-  static const _board = 20.0;
+  static const _board = 18.0;
+  static const _deck = 14.0;
 
   final List<Widget> slots;
 
   @override
   Widget build(BuildContext context) {
-    return Column(
+    return Stack(
       children: [
-        Expanded(
+        // 1. Arka ceviz dolap yüzeyi
+        const Positioned(
+          left: 0,
+          right: 0,
+          top: 0,
+          bottom: _board + _deck,
           child: WoodPanel(
-            color: const Color(0xFF6A452C),
+            color: Color(0xFF6A452C),
             child: DecoratedBox(
-              // Üst raftan düşen gölge ve kenarlara doğru koyulaşan iç yüzey.
-              decoration: const BoxDecoration(
+              // Üst raftan düşen gölge ve arka köşeye doğru koyulaşan iç yüzey.
+              decoration: BoxDecoration(
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  stops: [0, 0.16, 0.6, 1],
+                  stops: [0, 0.16, 0.65, 1],
                   colors: [
                     Color(0xA6000000),
                     Color(0x33000000),
-                    Color(0x08000000),
-                    Color(0x4D000000),
+                    Color(0x0A000000),
+                    Color(0x52000000),
                   ],
                 ),
               ),
-              child: Padding(
-                padding: const EdgeInsets.fromLTRB(8, 14, 8, 0),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.stretch,
-                  children: [for (final slot in slots) Expanded(child: slot)],
-                ),
-              ),
+              child: SizedBox.expand(),
             ),
           ),
         ),
-        const SizedBox(
+        // 2. Kitapların ve dekorların üzerine oturduğu yatay ahşap raf tablası
+        const Positioned(
+          left: 0,
+          right: 0,
+          bottom: _board,
+          height: _deck,
+          child: WoodPanel(
+            color: Color(0xFF845535),
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.topCenter,
+                  end: Alignment.bottomCenter,
+                  stops: [0, 0.28, 0.82, 1],
+                  colors: [
+                    Color(0x6E1A0B04),
+                    Color(0x221A0B04),
+                    Color(0x16FFE2B8),
+                    Color(0x38FFE2B8),
+                  ],
+                ),
+              ),
+              child: SizedBox.expand(),
+            ),
+          ),
+        ),
+        // 3. Rafın ön kenar çıtası
+        const Positioned(
+          left: 0,
+          right: 0,
+          bottom: 0,
           height: _board,
           child: WoodPanel(
             color: Color(0xFF9A643D),
@@ -413,17 +443,28 @@ class _Shelf extends StatelessWidget {
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  stops: [0, 0.14, 0.2, 1],
+                  stops: [0, 0.14, 0.24, 1],
                   colors: [
-                    Color(0x59FFE2B8),
+                    Color(0x66FFE2B8),
                     Color(0x33FFE2B8),
                     Color(0x00000000),
-                    Color(0x73000000),
+                    Color(0x7A000000),
                   ],
                 ),
               ),
               child: SizedBox.expand(),
             ),
+          ),
+        ),
+        // 4. Kitaplar ve 3D dekorlar raf tablasının üzerinde konumlanır
+        Positioned.fill(
+          left: 8,
+          top: 14,
+          right: 8,
+          bottom: _board + 5,
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [for (final slot in slots) Expanded(child: slot)],
           ),
         ),
       ],

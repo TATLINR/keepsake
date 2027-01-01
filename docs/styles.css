@@ -1317,13 +1317,34 @@ button {
 .decor-shelf-stage {
   background-color: var(--walnut-recess);
   background-image:
-    linear-gradient(180deg, rgba(0, 0, 0, 0.48) 0%, rgba(0, 0, 0, 0.14) 22%, rgba(0, 0, 0, 0.04) 65%, rgba(0, 0, 0, 0.32) 100%),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.48) 0%, rgba(0, 0, 0, 0.14) 22%, rgba(0, 0, 0, 0.04) 68%, rgba(0, 0, 0, 0.34) 100%),
     repeating-linear-gradient(180deg, rgba(255, 217, 168, 0.04) 0px, rgba(255, 217, 168, 0.04) 2px, rgba(0, 0, 0, 0.04) 2px, rgba(0, 0, 0, 0.04) 7px);
-  padding: 26px 24px 0;
+  padding: 26px 24px 6px;
   display: grid;
   grid-template-columns: repeat(8, minmax(0, 1fr));
   align-items: end;
   gap: 12px;
+  position: relative;
+}
+
+/* Horizontal 3D wooden top shelf surface that decors sit on */
+.decor-shelf-stage::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 16px;
+  background-color: #845535;
+  background-image: linear-gradient(
+    180deg,
+    rgba(26, 11, 4, 0.45) 0%,
+    rgba(26, 11, 4, 0.12) 32%,
+    rgba(255, 226, 184, 0.1) 82%,
+    rgba(255, 226, 184, 0.24) 100%
+  );
+  z-index: 0;
+  pointer-events: none;
 }
 
 .decor-figure {
@@ -1332,16 +1353,34 @@ button {
   align-items: center;
   margin: 0;
   position: relative;
-  padding-bottom: 4px;
+  padding-bottom: 0;
+  z-index: 1;
+}
+
+/* Grounded two-stage contact shadow on the wooden shelf ledge */
+.decor-figure::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 72%;
+  height: 10px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(10, 4, 1, 0.72) 0%, rgba(10, 4, 1, 0.34) 55%, rgba(10, 4, 1, 0) 100%);
+  z-index: 0;
+  pointer-events: none;
 }
 
 .decor-figure img {
+  position: relative;
+  z-index: 1;
   height: 92px;
   width: auto;
   max-width: 100%;
   object-fit: contain;
   object-position: bottom center;
-  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.42));
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.28));
   transition: transform 0.25s var(--ease-out);
 }
 
@@ -1350,9 +1389,9 @@ button {
 }
 
 .decor-plank {
-  height: 22px;
+  height: 20px;
   background-color: var(--walnut-board);
-  background-image: linear-gradient(180deg, rgba(255, 226, 184, 0.4) 0%, rgba(255, 226, 184, 0.15) 18%, rgba(0, 0, 0, 0) 28%, rgba(0, 0, 0, 0.46) 100%);
+  background-image: linear-gradient(180deg, rgba(255, 226, 184, 0.44) 0%, rgba(255, 226, 184, 0.16) 18%, rgba(0, 0, 0, 0) 28%, rgba(0, 0, 0, 0.48) 100%);
 }
 
 .decor-labels {

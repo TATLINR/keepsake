@@ -53,7 +53,13 @@ class BookSpine extends StatelessWidget {
           BoxShadow(
             color: Color(0x73000000),
             blurRadius: 7,
-            offset: Offset(3, 1),
+            offset: Offset(3, 2),
+          ),
+          BoxShadow(
+            color: Color(0x990A0401),
+            blurRadius: 4,
+            spreadRadius: -1,
+            offset: Offset(0, 3),
           ),
         ],
       ),
